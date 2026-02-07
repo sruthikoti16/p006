@@ -1,0 +1,14 @@
+html,body{
+  margin:0;
+  height: 100%;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 10pt;
+  background: linear-gradient(lightblue,white);
+  color: black;
+}
+#root{
+  height: 100%;
+}
+:focus{
+  outline: none;
+}
